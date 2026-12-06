@@ -343,4 +343,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: phobiamod-jar
-          path: build/libs/phobiamod-1.0.0.jar the 
+          path: build/libs/phobiamod-1.0.0.jar 
